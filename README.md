@@ -14,7 +14,6 @@ It's a plain static site with no build step, ready for GitHub Pages.
 | `js/main.js` | Contact details, listings, filters and the inspection booking form |
 | `images/` | Logo, monogram and favicon (add property and founder photos here) |
 | `fonts/` | Self-hosted fonts (Cormorant Garamond, Jost, Great Vibes; SIL Open Font License) |
-| `CNAME` | Custom domain for GitHub Pages |
 
 ## Updating content
 
@@ -40,9 +39,10 @@ There's no server. The inspection form opens WhatsApp (or the visitor's email ap
 
 1. Push these files to the repo's `main` branch.
 2. In the repo, go to **Settings > Pages**. Under "Build and deployment", choose **Deploy from a branch**, then select `main` and `/ (root)`.
-3. At your domain registrar, add these DNS records for `signatureandstone.com`:
+3. Add the custom domain: in **Settings > Pages > Custom domain**, enter `signatureandstone.com` and save. GitHub adds a `CNAME` file to the repo for you.
+4. At your domain registrar, add these DNS records for `signatureandstone.com`:
    - Four `A` records for `@` pointing to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`
    - A `CNAME` record for `www` pointing to `<your-github-username>.github.io`
-4. Back in **Settings > Pages**, check that the custom domain shows `signatureandstone.com`, then tick **Enforce HTTPS** once it's available. That can take up to a day.
+5. Back in **Settings > Pages**, check that the custom domain shows `signatureandstone.com`, then tick **Enforce HTTPS** once it's available. That can take up to a day.
 
 Note: GitHub Pages on a free account only works for **public** repos. To keep the repo private, you need GitHub Pro, or you can host on Netlify or Cloudflare Pages, which both serve private repos for free.
